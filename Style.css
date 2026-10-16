@@ -5,4 +5,20 @@ h1 {color: navy;
 }
 .intro{font-size: 18px;
     }
-body{background-color: blanchedalmond;}
+body{background-color:cadetblue}
+
+div{ padding: 20px;
+    Border: 2px solid;
+    border-radius: 8px; 
+    margin: 16px;
+    background-color:white;
+.kaart{
+    width: 300px;
+    height: 200px; 
+    box-sizing: border-box;
+    }
+}
+.header{
+    padding: 20px 40px;
+    background-color:darkgrey
+}
