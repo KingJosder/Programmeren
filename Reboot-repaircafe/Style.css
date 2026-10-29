@@ -1,0 +1,76 @@
+* { box-sizing: border-box; }
+.container{width: 100%; max-width: 960px;
+margin: 0 auto; padding: 0 16px;
+}
+Header{background-color: #1f4d3a;
+    padding: 8px 16px;
+    border-bottom: 4px solid #F2B134;
+}
+Body{background-color: #FBF5E9;
+}
+footer{background-color: gray;
+}
+nav a{color: #FBF5E9; 
+font-family: Georgia;
+font-size: 10px;
+font-weight: bold;}
+.hero{background-color: rgb(143, 244, 205);
+padding: 16px;
+text-align: center;}
+.kaart{background-color: white;
+padding: 24px;
+margin-bottom: 24px;
+border: 2px solid #2b2a27;
+border-radius: 8px;
+box-shadow: 6px 6px 0 #1f4d3a;
+}
+.knop{background-color: #F2B134;
+color: #2b2a27; 
+font-weight: bold;
+padding: 12px 24px;
+border: 2px solid #2b2a27;
+border-radius: 6px;
+box-shadow: 4px 4px 0 #2b2a27;
+cursor: pointer;
+}
+.portret{border-radius: 50%;
+border: 4px solid #1f4d3a;}
+h3{color: #1f4d3a;}
+.label{font-family: "Courier New", monospace;
+font-size: 14px;
+font-weight: Bold;
+color: white;
+background-color: #D9643A;
+border-radius: 4px;
+padding: 4px;}
+Reparatie
+.paginatitel{background-color: rgb(143, 244, 205);
+padding: 16px;}
+th{background-color: #1f4d3a;
+color: white;
+padding: 12px 8px;}
+td{border-bottom: 1px solid #e3efe6;
+}
+.prijs{font-weight: bold;
+color: #D9643A;}
+table{border: 2px solid black;
+    background-color: white;
+    width: 800px;
+    height: 300px;
+    margin: 0 auto 16px;
+}
+.kaart2{background-color: white;
+padding: 16px;
+margin-bottom: 24px;
+border: 2px solid #2b2a27;
+border-radius: 8px;
+box-shadow: 6px 6px 0 #1f4d3a;
+}
+.knop2{background-color: #F2B134;
+color: #2b2a27; 
+font-weight: bold;
+padding: 12px 24px;
+border: 2px solid #2b2a27;
+border-radius: 6px;
+box-shadow: 4px 4px 0 #2b2a27;
+cursor: pointer;}
