@@ -53,7 +53,10 @@ font-weight: Bold;
 color: white;
 background-color: #D9643A;
 border-radius: 4px;
-padding: 4px;}
+padding: 4px 8px;
+display: inline-block;
+margin-top: 8px;
+}
 
 .pagina{background-color: rgb(227, 239, 230);
 padding: 16px;}
@@ -138,3 +141,4 @@ transition: color 0.3s ease;}
     font-size: 1rem;
     color: #1A271F;
     outline: none;}
+    .vragen{margin: 0 auto; padding: 0 16px;}
